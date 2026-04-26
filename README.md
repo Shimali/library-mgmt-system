@@ -1,4 +1,5 @@
-# Library Management System — Design Documentation
+# Library Management System
+Library Management System helps librarians manage books, patrons, and lending processes efficiently.
 
 ## Table of Contents
 1. [Architecture Overview](#1-architecture-overview)
